@@ -1,0 +1,77 @@
+music = {
+	name = "ddlc_doki_doki_literature_club_main_theme"
+	file = "ddlc_doki_doki_literature_club_main_theme.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ddlc_ohayou_sayori"
+	file = "ddlc_ohayou_sayori.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ddlc_dreams_of_love_and_literature"
+	file = "ddlc_dreams_of_love_and_literature.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ddlc_okay_everyone"
+	file = "ddlc_okay_everyone.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ddlc_play_with_me"
+	file = "ddlc_play_with_me.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ddlc_poem_panic"
+	file = "ddlc_poem_panic.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ddlc_daijoubu"
+	file = "ddlc_daijoubu.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ddlc_my_feelings"
+	file = "ddlc_my_feelings.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ddlc_my_confession"
+	file = "ddlc_my_confession.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ddlc_sayo_nara"
+	file = "ddlc_sayo_nara.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ddlc_just_monika"
+	file = "ddlc_just_monika.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ddlc_i_still_love_you"
+	file = "ddlc_i_still_love_you.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ddlc_your_reality"
+	file = "ddlc_your_reality.ogg"
+	volume = 0.65
+}

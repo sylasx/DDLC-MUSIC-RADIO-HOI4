@@ -1,0 +1,11 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ddlc_ost_faceplate"
+		texturefile = "gfx/interface/ddlc_ost_faceplate.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_ddlc_ost_album_art"
+		texturefile = "gfx/interface/ddlc_ost_album_art.dds"
+	}
+}
